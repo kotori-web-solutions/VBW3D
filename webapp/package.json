@@ -1,0 +1,21 @@
+{
+  "name": "victory-boogie-woogie",
+  "version": "1.0.0",
+  "author": "kotori web solutions Maren Arnhold, Berlin",
+  "license": "CC-BY-NC-4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "node tools/extract.cjs",
+    "test": "node --test tests/art.test.js",
+    "test:languages": "node tests/languages.cjs",
+    "test:legal": "node tests/legal.cjs",
+    "test:music": "node tests/music.cjs",
+    "test:pixels": "node tests/compare.cjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.4",
+    "playwright": "1.62.1",
+    "pngjs": "7.0.0"
+  }
+}
